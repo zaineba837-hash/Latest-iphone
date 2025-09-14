@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latest iPhone Release 2025 - Features & Specs</title>
+    <meta name="description" content="Get all the latest news about the newest iPhone release 2025, including design, features, specs, and release information.">
+    <meta name="keywords" content="iPhone 2025, latest iPhone, new iPhone features, iPhone design, iPhone specs">
+    <meta name="robots" content="index, follow">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000; /* Black background */
+            color: #fff; /* White text */
+        }
+        header {
+            background-color: #ff0000; /* Red header */
+            text-align: center;
+            padding: 20px 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2em;
+        }
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+        h2 {
+            color: #ff0000; /* Red headings */
+            margin-top: 30px;
+        }
+        p {
+            margin: 15px 0;
+        }
+        footer {
+            text-align: center;
+            background-color: #111;
+            padding: 15px 0;
+            color: #aaa;
+            margin-top: 40px;
+        }
+        a {
+            color: #ff0000;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Latest iPhone Release 2025</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Introduction</h2>
+            <p>
+                Apple has released the latest iPhone, bringing new features, design improvements, and powerful performance. This iPhone is built to provide the best user experience for everyone.
+            </p>
+        </section>
+
+        <section>
+            <h2>Design</h2>
+            <p>
+                The new iPhone comes with a sleek, modern design. It features a durable glass back, aluminum frame, and comes in colors including black, white, and red. The device is lightweight and fits comfortably in your hand.
+            </p>
+        </section>
+
+        <section>
+            <h2>Features</h2>
+            <p>
+                The latest iPhone includes an advanced camera system for stunning photos and videos, a faster processor for seamless performance, improved battery life, and enhanced security features. It also supports 5G connectivity for faster internet speeds.
+            </p>
+        </section>
+
+        <section>
+            <h2>Specifications</h2>
+            <p>
+                - Display: Super Retina XDR OLED<br>
+                - Processor: A17 Bionic chip<br>
+                - Storage: 128GB / 256GB / 512GB / 1TB<br>
+                - Operating System: iOS 19<br>
+                - Camera: Triple-lens rear camera, advanced night mode<br>
+                - Battery: Up to 24 hours talk time
+            </p>
+        </section>
+
+        <section>
+            <h2>Release Information</h2>
+            <p>
+                The latest iPhone is available worldwide starting this month. You can purchase it online through <a href="https://www.apple.com">Apple's official website</a> or at authorized Apple stores.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Apple iPhone News. All rights reserved.
+    </footer>
+</body>
+</html>
